@@ -4,7 +4,7 @@ Authur: Arslan Ismail [AI] (arslanismail840@gmail.com)
 
 -->
 
-# Conduit Database Style Guide
+#  Database Style Guide
 
 Reasons for using a naming convention (as opposed to allowing programmers to choose any character sequence) include the following:
 
@@ -14,7 +14,7 @@ Reasons for using a naming convention (as opposed to allowing programmers to cho
 
 ## Table of Contents
 
-- [AION Digital Database Rules](#aion-db-rules)
+- [ Database Rules](#aion-db-rules)
 - [SQL Server Object Name Convention](#sql-server-object-name-convention)
 - [SQL Server Data Types Recommendation](#data-types-recommendation)
 - [T-SQL Programming T-SQL Style](#t-sql-programming-style)
