@@ -3,5 +3,6 @@ Welcome to the Conduit Product wiki!
 ***
 
 Navigation:
-- [[Coding Guidelines]]
-- [[Database Guide Lines]]
+- [[Git Guidelines]]
+- [[Database Guidelines]]
+- [[NodeJs Style Guidelines]]
